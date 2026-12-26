@@ -1,1 +1,12 @@
-{"description":"Verdant Reach — The Cartographer's Road: a complete open world game with 9 districts, 14 landmarks, a 12-task atlas quest, townsfolk, wildlife, a wagon, horses and a boat. Offline desktop browser, keyboard and mouse.","license":"MIT","name":"verdant-reach","private":true,"scripts":{"serve":"node serve.ts","test":"node --test tests/game.test.mjs"},"type":"module","version":"1.0.0"}
+{
+  "description": "Verdant Reach \u2014 The Cartographer's Road: a complete open world game with 12 districts, 24 landmarks, a 21-task atlas quest plus side errands, 36 townsfolk, wildlife, and six ways to travel \u2014 foot, horse, wagon, boat, raft, sled and sky balloon. Offline desktop browser, keyboard and mouse.",
+  "license": "MIT",
+  "name": "verdant-reach",
+  "private": true,
+  "scripts": {
+    "serve": "node serve.ts",
+    "test": "node --test tests/game.test.mjs"
+  },
+  "type": "module",
+  "version": "2.0.0"
+}

@@ -1,11 +1,15 @@
 // Verdant Reach — The Cartographer's Road, an open world game built for MAKE.FUN.
-// Scale: one continuous continent of 9 districts (harbor, windmill downs,
-// pine forest, snowfield, desert mesa, crystal hollow, marsh, orchard town
-// and royal ruins), 14 named landmarks, a 12-task atlas quest chain that
-// crosses the whole map, 20 named townsfolk, biome wildlife, 72 star
-// shards, and four ways to travel: on foot, horse, road wagon and ferry
-// skiff. A live minimap, a full atlas map, golden route guidance along the
-// road network, a day/night cycle, weather and synthesized music complete it.
+// Scale: one continuous continent of 12 districts (harbor, windmill downs,
+// lake boardwalks, pine forest, snowfield, amber steppe, desert mesa, crystal
+// hollow, marsh, coral bay, orchard town and royal ruins), 24 named
+// landmarks, a 21-task atlas quest chain plus 8 side errands that cross the
+// whole map, 36 named townsfolk, biome wildlife, 120 star shards, fishing,
+// and six ways to travel: on foot, horse, road wagon, ferry skiff, lake raft,
+// frost sled and sky balloon. A live minimap, a full atlas map with
+// click-to-travel, golden route guidance along the 15-road network, a
+// day/night cycle with dawn and dusk light, per-biome weather (rain, snow,
+// dust, mist), cloud shadows, birds, fireflies and synthesized lute-and-pad
+// music complete it. Progress saves to localStorage; everything runs offline.
 // This entrypoint is only the packager: it copies game/ plus screenshots/
 // into the output directory and writes a deterministic dossier.json.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
@@ -31,7 +35,7 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const entryName = 'Verdant Reach — The Cartographer’s Road';
-const entryScale = '9 districts, 14 landmarks, 12 atlas tasks, 20 townsfolk, 72 star shards, wagon + horses + boat';
+const entryScale = '12 districts, 24 landmarks, 21 atlas tasks + 8 errands, 36 townsfolk, 120 star shards, wagon + horses + boat + raft + sled + sky balloon';
 console.log(`${entryName} - ${entryScale}: packaging game and screenshots`);
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
