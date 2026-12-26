@@ -1,5 +1,10 @@
 # Verdant Reach — The Cartographer's Road
 
+![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg) ![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mrzaepudin40/verdant-reach/rank.svg) ![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mrzaepudin40/verdant-reach/reward.svg)
+
+Entry for [Make the best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000) on make.fun.
+
+
 **Verdant Reach** is a complete open world game that runs offline in a desktop
 browser from static files. You are the cartographer of a continent that has
 never been fully mapped: chart all **12 districts** and **24 landmarks**,
